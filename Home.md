@@ -11,7 +11,7 @@
 <br>
 
 ## 📘 Document
-
+- [#1 LGTM](https://github.com/YunHaaaa/UROP/wiki/LGTM)
 
 <br>
 
